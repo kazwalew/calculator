@@ -6,6 +6,7 @@ Add, subtract divide or multiply two numbers, then display the result.
 
 ## Requirements
 Python 3
+Pytest 9.11
 ## How to run it
 `chmod +x run.sh`
 `./run.sh`
@@ -14,8 +15,6 @@ The program will output an answer.
 If the program is on its second or further loop, you may use the previous answer as the first number, or press c to overwrite it.
 stop the program with ctrl + c
 ## Example test
-`./run.sh`
-`6`
-`*`
-`7`
-6*7=42
+`source /opt/python-venv/sccm-4910/bin/activate`
+`./check.sh`
+all 5 tests pass
